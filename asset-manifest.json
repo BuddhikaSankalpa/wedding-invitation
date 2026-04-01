@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/wedding-invitation/static/css/main.ce606060.css",
+    "main.js": "/wedding-invitation/static/js/main.ed714452.js",
+    "index.html": "/wedding-invitation/index.html",
+    "main.ce606060.css.map": "/wedding-invitation/static/css/main.ce606060.css.map",
+    "main.ed714452.js.map": "/wedding-invitation/static/js/main.ed714452.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.ce606060.css",
+    "static/js/main.ed714452.js"
+  ]
+}
